@@ -5,10 +5,10 @@ const database = require('./database/database');
 
 // Configuração inicial
 if (dotenvResult.error) {
-    console.log(colors.red('❌ Erro ao carregar o arquivo .env'));
+    console.log(colors.red('Erro ao carregar o arquivo .env'));
 } else {
     const count = Object.keys(dotenvResult.parsed).length;
-    console.log(colors.yellow(`[Dotenv] 💡 ${count} variáveis de ambiente carregadas do .env`));
+    console.log(colors.yellow(`[Dotenv] ${count} variáveis de ambiente carregadas do .env`));
 }
 
 const client = new Client({
@@ -38,7 +38,7 @@ process.on('unhandledRejection', (err) => {
 
 // Verifica se o token do bot está presente
 if (!process.env.DISCORD_TOKEN) {
-    console.log(colors.red('❌ Variável DISCORD_TOKEN ausente no .env'));
+    console.log(colors.red('Variável DISCORD_TOKEN ausente no .env'));
     process.exit(1);
 }
 

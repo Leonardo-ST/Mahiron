@@ -1,5 +1,3 @@
-// Importe o 'set' ao invés (ou além) do 'push' e 'update'
-const { ref, get, set } = require('firebase/database'); 
 const database = require('../database/database');
 
 module.exports = {
@@ -14,7 +12,7 @@ module.exports = {
 
     async execute(message, args, client) {
         try {
-            const serverRef = ref(database, `servers/${message.guild.id}`);
+            const serverRef = database.collection('servers').doc(message.guild.id);
             const serverData = {
                 id: message.guild.id,
                 name: message.guild.name,
@@ -22,10 +20,7 @@ module.exports = {
                 createdAt: message.guild.createdAt.toISOString(),
             };
 
-            // -------- AQUI ESTÁ A MUDANÇA --------
-            // Troque 'push' por 'set'
-            await set(serverRef, serverData); 
-            // -------------------------------------
+            await serverRef.set(serverData);
 
             message.reply('Servidor salvo com sucesso!');
         } catch (error) {

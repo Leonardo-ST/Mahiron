@@ -1,34 +1,27 @@
 const colors = require('colors');
-//cria uma conecção com a firebase
-const { initializeApp } = require('firebase/app');
-const { getDatabase } = require('firebase/database');
+const { cert, getApps, initializeApp } = require('firebase-admin/app');
+const { getFirestore } = require('firebase-admin/firestore');
 
-// Sua configuração do Firebase aqui
-const firebaseConfig = {
-    apiKey: process.env.API_KEY,
-    authDomain: process.env.AUTH_DOMAIN,
-    databaseURL: process.env.DATABASE_URL,
-    projectId: process.env.PROJECT_ID,
-    storageBucket: process.env.STORAGE_BUCKET,
-    messagingSenderId: process.env.MESSAGING_SENDER_ID,
-    appId: process.env.APP_ID,
-    measurementId: process.env.MEASUREMENT_ID
-};
+function loadServiceAccount() {
+    const rawCredentials = process.env.MAHIRON_SDK;
 
-const app = initializeApp(firebaseConfig);
-const database = getDatabase(app);
-
-// Exporta o database para uso em outros arquivos
-const {set, ref, onValue } = require('firebase/database');
-
-// Teste de conexão
-const connectedRef = ref(database, '.info/connected');
-onValue(connectedRef, (snap) => {
-    if (snap.val() === true) {
-        console.log(colors.green('[Database] Conectado ao Firebase Database'));
-    } else {
-        console.log(colors.red('[Database] Desconectado do Firebase Database'));
+    if (!rawCredentials) {
+        throw new Error('Variável MAHIRON_SDK ausente no ambiente');
     }
+
+    try {
+        return JSON.parse(rawCredentials);
+    } catch (error) {
+        throw new Error(`MAHIRON_SDK não contém um JSON válido: ${error.message}`);
+    }
+}
+
+const app = getApps()[0] || initializeApp({
+    credential: cert(loadServiceAccount())
 });
+
+const database = getFirestore(app);
+
+console.log(colors.green('[Database] Cloud Firestore inicializado'));
 
 module.exports = database;

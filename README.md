@@ -23,7 +23,7 @@ Originally created for the *Insomnia* Discord server — now open source and ava
 ✅ Automatic logging for VIP addition and removal
 ✅ Expiration checking every minute
 ✅ Mention-based command system
-✅ Real-time Firebase integration
+✅ Cloud Firestore integration through Firebase Admin
 ✅ Fully customizable configuration
 
 ---
@@ -67,8 +67,8 @@ Originally created for the *Insomnia* Discord server — now open source and ava
 
 1. Go to [Firebase Console](https://console.firebase.google.com/)
 2. Create a new project
-3. Enable **Realtime Database**
-4. Copy your Firebase config values into `.env`
+3. Enable **Cloud Firestore**
+4. Create a service account and place its JSON in `MAHIRON_SDK`
 
 ---
 
@@ -78,15 +78,8 @@ Originally created for the *Insomnia* Discord server — now open source and ava
 DISCORD_TOKEN=your_bot_token
 VIPS_CHANNEL_ID=logs_channel_id
 
-# Firebase Config
-API_KEY=your_api_key
-DATABASE_URL=your_database_url
-AUTH_DOMAIN=your_auth_domain
-PROJECT_ID=your_project_id
-STORAGE_BUCKET=your_storage_bucket
-MESSAGING_SENDER_ID=your_sender_id
-APP_ID=your_app_id
-MEASUREMENT_ID=your_measurement_id
+# Firebase Admin service account JSON (single line)
+MAHIRON_SDK={"type":"service_account",...}
 ```
 
 ---
@@ -134,7 +127,7 @@ Mahiron/
 Mahiron automatically logs:
 
 * VIP additions and expirations
-* Firebase connection status
+* Firestore initialization status
 * Command usage
 * Errors and exceptions
 
@@ -150,7 +143,7 @@ Mahiron automatically logs:
 * VIP roles **must be below** the bot’s highest role
 * The log channel must allow the bot to send messages
 * Keep your `.env` **private**
-* Check Firebase **security rules**
+* Restrict access to the Firebase service account with appropriate **IAM roles**
 
 ---
 
@@ -169,7 +162,7 @@ You can edit:
 ## 🔒 Security
 
 * Role hierarchy verification
-* Firebase rules enforcement
+* Firebase Admin credentials kept outside source control
 * Command-level permissions
 * Centralized error handling
 * Sensitive data in `.env`

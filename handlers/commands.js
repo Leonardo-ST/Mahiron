@@ -6,7 +6,7 @@ module.exports = (client) => {
     const commandsPath = path.join(__dirname, '..', 'commands');
 
     if (!fs.existsSync(commandsPath)) {
-        console.log(colors.red('[Handler] ❌ Crie uma pasta "commands" para adicionar comandos!'));
+        console.log(colors.red('[Handler] Crie uma pasta "commands" para adicionar comandos!'));
         return;
     }
 
@@ -16,7 +16,7 @@ module.exports = (client) => {
         const command = require(path.join(commandsPath, file));
 
         if (!command?.name || typeof command.execute !== 'function') {
-            console.log(colors.red(`[Comandos] ⚠️ Comando ${file} inválido!`));
+            console.log(colors.red(`[Comandos] Comando ${file} inválido!`));
             continue;
         }
 
@@ -28,7 +28,7 @@ module.exports = (client) => {
             }
         }
 
-        console.log(colors.blue(`[Comandos] ✅ ${command.name} carregado!`));
+        console.log(colors.blue(`[Comandos] ${command.name} carregado!`));
     }
 
     console.log(colors.green(`[Handler] ${client.commands.size} comandos prontos.`));

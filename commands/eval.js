@@ -1,4 +1,3 @@
-const { ref, get, push, update } = require('firebase/database');
 const database = require('../database/database');
 const util = require('util'); // Importa o módulo util para inspeção de objetos
 
@@ -15,12 +14,12 @@ module.exports = {
         try {
             // --- INÍCIO DA VERIFICAÇÃO DE PERMISSÃO ---
         const authorId = message.author.id;
-        const devRef = ref(database, `developers/iddiscord/${authorId}`);
-        const snapshot = await get(devRef);
+        const devRef = database.collection('developers').doc(authorId);
+        const snapshot = await devRef.get();
 
  // Se o snapshot NÃO existir, significa que o ID dele não está na lista.
-      if (!snapshot.exists()) {
-      return message.reply('**<:MahiroTired:1169228093244846181>・Ahm… desculpa, mas… você não tem permissão pra usar esse comando, tá?**');
+      if (!snapshot.exists) {
+    return message.reply('**Ahm… desculpa, mas… você não tem permissão pra usar esse comando, tá?**');
        }
 
 
@@ -46,7 +45,7 @@ module.exports = {
 
             message.reply(`**✅・Resultado**:\n\`\`\`js\n${response}\n\`\`\``);
         } catch (err) {
-            await message.reply(`**❎・Erro**:\n\`\`\`js\n${err.message}\n\`\`\``);
+            await message.reply(`**Erro**:\n\`\`\`js\n${err.message}\n\`\`\``);
         }
     }
 }

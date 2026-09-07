@@ -21,7 +21,7 @@ module.exports = {
             );
         } catch (err) {
             console.error(`[Ping] Erro ao medir ping:`, err);
-            await message.channel.send('❌ Oops... algo deu errado ao medir o ping.');
+            await message.channel.send('Oops... algo deu errado ao medir o ping.');
         }
     },
 };

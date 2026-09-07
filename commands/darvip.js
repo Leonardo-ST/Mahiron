@@ -9,12 +9,12 @@ module.exports = {
         // Verifica cargo necessário
         const REQUIRED_ROLE_ID = '1094990574194540684';
         if (!message.member.roles.cache.has(REQUIRED_ROLE_ID)) {
-            return message.reply('**❌・Você não possui permissão para usar este comando!**');
+            return message.reply('**Você não possui permissão para usar este comando!**');
         }
 
         // Verifica permissões
         if (!message.member.permissions.has(PermissionFlagsBits.ManageRoles)) {
-            return message.reply('**❌・Você não possui permissão para usar este comando!**');
+            return message.reply('**Você não possui permissão para usar este comando!**');
         }
 
         // Tenta pegar o usuário por menção primeiro, se não houver, tenta por ID
@@ -24,12 +24,12 @@ module.exports = {
         } else {
             const id = args[0];
             if (!id) {
-                return message.reply('**❌・Você precisa mencionar um usuário ou fornecer um ID!**');
+                return message.reply('**Você precisa mencionar um usuário ou fornecer um ID!**');
             }
             try {
                 target = await message.guild.members.fetch(id);
             } catch (error) {
-                return message.reply('**❌・ID inválido ou usuário não encontrado!**');
+                return message.reply('**ID inválido ou usuário não encontrado!**');
             }
         }
 
@@ -44,14 +44,14 @@ module.exports = {
 
         // Verifica argumentos
         if (!target || !vipType || !duration || !VIP_ROLES[vipType]) {
-            return message.reply('**❌・Use: (@user ou ID) <vip1/vip2> <duração>\nExemplos:\n`@usuario vip1 30d`\n`123456789 vip1 30d`**');
+            return message.reply('**Use: (@user ou ID) <vip1/vip2> <duração>\nExemplos:\n`@usuario vip1 30d`\n`123456789 vip1 30d`**');
         }
 
         try {
             // Converte duração
             const durationMs = ms(duration);
             if (!durationMs) {
-                return message.reply('**❌・Duração inválida! Use formato como: 1h, 1d, 7d, 30d**');
+                return message.reply('**Duração inválida! Use formato como: 1h, 1d, 7d, 30d**');
             }
 
             const roleId = VIP_ROLES[vipType];
@@ -79,7 +79,7 @@ module.exports = {
             message.reply(`**✅・Cargo ${vipName} adicionado a ${target.user.tag} por ${duration}**`);
         } catch (err) {
             console.error(err);
-            message.reply('**❌・Ocorreu um erro ao adicionar o cargo temporário**');
+            message.reply('**Ocorreu um erro ao adicionar o cargo temporário**');
         }
     }
 };

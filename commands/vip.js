@@ -1,5 +1,5 @@
-const { ref, get } = require('firebase/database');
 const database = require('../database/database');
+const { timedRoleDocument } = require('../database/paths');
 const { EmbedBuilder } = require('discord.js');
 
 module.exports = {
@@ -10,20 +10,20 @@ module.exports = {
             const userId = message.mentions.users.first()?.id || message.author.id;
             const guildId = message.guild.id;
 
-            // Busca os dados do VIP no Firebase
-            const timedRoleRef = ref(database, `timedRoles/${guildId}/${userId}`);
-            const snapshot = await get(timedRoleRef);
+            // Busca diretamente o documento do VIP no Firestore
+            const timedRoleRef = timedRoleDocument(database, guildId, userId);
+            const snapshot = await timedRoleRef.get();
 
-            if (!snapshot.exists()) {
-                return message.reply('**❌・Este usuário não possui VIP ativo!**');
+            if (!snapshot.exists) {
+                return message.reply('**Este usuário não possui VIP ativo!**');
             }
 
-            const vipData = snapshot.val();
+            const vipData = snapshot.data();
             const now = Date.now();
             const timeLeft = vipData.expiresAt - now;
 
             if (timeLeft <= 0) {
-                return message.reply('**❌・O VIP deste usuário já expirou!**');
+                return message.reply('**O VIP deste usuário já expirou!**');
             }
 
             // Calcula o tempo restante em dias, horas e minutos
@@ -60,7 +60,7 @@ module.exports = {
 
         } catch (error) {
             console.error('Erro ao verificar tempo de VIP:', error);
-            message.reply('**❌・Ocorreu um erro ao verificar o tempo de VIP!**');
+            message.reply('**Ocorreu um erro ao verificar o tempo de VIP!**');
         }
     }
 };

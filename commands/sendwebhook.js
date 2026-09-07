@@ -1,5 +1,5 @@
-const { ref, get } = require("firebase/database");
 const database = require('../database/database');
+const { webhookDocument } = require('../database/paths');
 const { WebhookClient, EmbedBuilder, Colors, PermissionFlagsBits } = require("discord.js");
 
 // --- NOVOS ERROS CUSTOMIZADOS ---
@@ -94,7 +94,7 @@ const ask = async (botMessage, filter, collectorOptions, question, options = {})
     if (optional && (!content || skipWords.includes(content.toLowerCase()))) {
       result = null; // Usuário pulou
     } else if (!content && !optional) {
-       await botMessage.edit({ content: "⚠️・Esta resposta é obrigatória! Tente novamente.", embeds: [] });
+      await botMessage.edit({ content: "Esta resposta é obrigatória! Tente novamente.", embeds: [] });
        await new Promise(r => setTimeout(r, 2000));
        if (userReply.deletable) await userReply.delete().catch(() => {}); // Apaga o input inválido
        return ask(botMessage, filter, collectorOptions, question, options); 
@@ -124,7 +124,7 @@ module.exports = {
    */
   async execute(message, args, client) {
     if (!message.member.permissions.has(PermissionFlagsBits.Administrator)) {
-      return message.reply("**❌・Você não possui permissão para usar este comando!**");
+      return message.reply("**Você não possui permissão para usar este comando!**");
     }
 
     const filter = (m) => m.author.id === message.author.id;
@@ -150,12 +150,12 @@ module.exports = {
                 { lastAnswer: data.name }
               );
               
-              const dbRef = ref(database, `webhooks/${data.name}`);
-              const snap = await get(dbRef);
-              const webhookData = snap.val();
+              const dbRef = webhookDocument(database, data.name);
+              const snap = await dbRef.get();
+              const webhookData = snap.exists ? snap.data() : null;
               
               if (!webhookData) {
-                await botMessage.edit("**❌・Webhook não encontrada! Tente novamente.**");
+                await botMessage.edit("**Webhook não encontrada! Tente novamente.**");
                 await new Promise(r => setTimeout(r, 2500));
                 continue; 
               }
@@ -173,7 +173,7 @@ module.exports = {
               
               const type = data.type?.toLowerCase();
               if (type !== 'mensagem' && type !== 'embed') {
-                 await botMessage.edit("**⚠️・Tipo inválido!** Tente `mensagem` ou `embed`.");
+                 await botMessage.edit("**Tipo inválido!** Tente `mensagem` ou `embed`.");
                  await new Promise(r => setTimeout(r, 2500));
                  continue;
               }
@@ -348,12 +348,12 @@ module.exports = {
       let errorMsg;
       
       if (err instanceof UserCancelledError) {
-         errorMsg = err.message === "EnvioCanceladoPeloUsuario" ? '**🚫・Envio cancelado!**' : '**🚫・Operação cancelada!**';
+         errorMsg = err.message === "EnvioCanceladoPeloUsuario" ? '**Envio cancelado!**' : '**Operação cancelada!**';
       } else if (err instanceof UserTimeoutError) {
-         errorMsg = '**⏰・Tempo esgotado!**';
+         errorMsg = '**Tempo esgotado!**';
       } else {
          console.error('Erro ao enviar webhook:', err);
-         errorMsg = '**⚙️・Ocorreu um erro inesperado!**';
+         errorMsg = '**Ocorreu um erro inesperado!**';
       }
       
       if (botMessage) {
