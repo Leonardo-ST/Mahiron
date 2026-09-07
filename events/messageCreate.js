@@ -1,7 +1,7 @@
 module.exports = {
     name: 'messageCreate',
     async execute(message, client) {
-        const PREFIX = '<@823888567214014525> '; //coloque o prefixo desejado aqui
+        const PREFIX = 'm.'; //coloque o prefixo desejado aqui
         
         if (message.author.bot) return;
         if (!message.content.startsWith(PREFIX)) return;
@@ -17,7 +17,7 @@ module.exports = {
             await command.execute(message, args, client);
         } catch (err) {
             console.error('Erro ao executar comando:', err);
-            message.reply('Ocorreu um erro ao executar o comando.');
+            message.reply(`Ocorreu um erro ao executar o comando.\n\nErro: ${err}`);
         }
     }
 };

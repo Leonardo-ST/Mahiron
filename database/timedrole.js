@@ -18,7 +18,7 @@ class TimedRole {
     static async addTimedRole(userId, guildId, roleId, duration, client, vipType) {
         const expiresAt = Date.now() + duration;
         
-        const timedRoleRef = ref(database, `timedRoles/${guildId}/${userId}`);
+        const timedRoleRef = ref(database, `servers/timedRoles/${guildId}/${userId}`);
         await set(timedRoleRef, {
             roleId: roleId,
             expiresAt: expiresAt,
@@ -51,7 +51,7 @@ class TimedRole {
      * @param {import('discord.js').Client} client
      */
     static async checkExpiredRoles(client) {
-        const timedRolesRef = ref(database, 'timedRoles');
+        const timedRolesRef = ref(database, 'servers/timedRoles');
         const snapshot = await get(timedRolesRef);
 
         if (!snapshot.exists()) return;
@@ -86,7 +86,7 @@ class TimedRole {
                         }
                         
                         // Remove do banco de dados
-                        await remove(ref(database, `timedRoles/${guildId}/${userId}`));
+                        await remove(ref(database, `servers/timedRoles/${guildId}/${userId}`));
                     } catch (err) {
                         console.error(colors.red(`[TimedRole] Erro ao remover cargo: ${err}`));
                     }
