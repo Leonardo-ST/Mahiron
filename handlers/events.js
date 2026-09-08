@@ -23,10 +23,16 @@ module.exports = (client) => {
         // Atualização para evitar o DeprecationWarning
         const eventName = event.name === 'ready' ? 'clientReady' : event.name;
 
+        const runEvent = (...args) => {
+            Promise.resolve(event.execute(...args, client)).catch((error) => {
+                console.error(`[Eventos] Erro não tratado em ${eventName}:`, error);
+            });
+        };
+
         if (event.once) {
-            client.once(eventName, (...args) => event.execute(...args, client));
+            client.once(eventName, runEvent);
         } else {
-            client.on(eventName, (...args) => event.execute(...args, client));
+            client.on(eventName, runEvent);
         }
 
         console.log(colors.yellow(`[Eventos] ${eventName} carregado!`));

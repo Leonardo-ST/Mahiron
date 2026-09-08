@@ -2,6 +2,7 @@ const colors = require('colors');
 const dotenvResult = require('dotenv').config();
 const { Client, GatewayIntentBits, Collection, Partials } = require('discord.js');
 const database = require('./database/database');
+const { createMusicSystem } = require('./services/music');
 
 // Configuração inicial
 if (dotenvResult.error) {
@@ -15,12 +16,14 @@ const client = new Client({
     intents: [
         GatewayIntentBits.Guilds,
         GatewayIntentBits.GuildMessages,
-        GatewayIntentBits.MessageContent
+        GatewayIntentBits.MessageContent,
+        GatewayIntentBits.GuildVoiceStates
     ],
     partials: [Partials.Channel]
 });
 
 client.commands = new Collection();
+client.music = createMusicSystem(client);
 
 // Carrega os handlers
 const commandHandler = require('./handlers/commands');
@@ -43,4 +46,6 @@ if (!process.env.DISCORD_TOKEN) {
 }
 
 // Login do bot
-client.login(process.env.DISCORD_TOKEN);
+client.login(process.env.DISCORD_TOKEN).catch((error) => {
+    console.error(colors.red('[Client] Falha ao conectar ao Discord:'), error);
+});

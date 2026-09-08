@@ -17,7 +17,9 @@ module.exports = {
             await command.execute(message, args, client);
         } catch (err) {
             console.error('Erro ao executar comando:', err);
-            message.reply(`Ocorreu um erro ao executar o comando.\n\nErro: ${err}`);
+            await message.reply(`Ocorreu um erro ao executar o comando.\n\nErro: ${err}`).catch((replyError) => {
+                console.error('Erro ao responder sobre falha do comando:', replyError);
+            });
         }
     }
 };

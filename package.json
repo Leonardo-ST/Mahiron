@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "main": "bot.js",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "local:start": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File ./start-local.ps1",
+    "local:stop": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File ./stop-local.ps1"
   },
   "keywords": [],
   "author": "",
@@ -14,6 +16,7 @@
     "discord.js": "^14.24.1",
     "dotenv": "^17.2.3",
     "firebase-admin": "^13.0.0",
+    "lavalink-client": "^2.10.0",
     "ms": "^2.1.3"
   }
 }

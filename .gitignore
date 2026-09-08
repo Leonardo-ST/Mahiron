@@ -1,5 +1,13 @@
 .env
+.local-pids/
+.local-logs/
 node_modules/
 package-lock.json
 scripts/
+lavalink/Lavalink.jar
+lavalink/plugins/
+lavalink/logs/
+lavalink/secrets/
+tools/
 test/
+lavalink/
