@@ -1,0 +1,2736 @@
+{
+  "videoId": "ViOzYSYWCMM",
+  "snapshot": "b33460b38ad13b5cd07da75e46444397cf0ea2df",
+  "runs": {
+    "Android-formats.jsonl": [
+      {
+        "type": "capability",
+        "client": "Android",
+        "identifier": "ANDROID",
+        "playback": true,
+        "oauth": false,
+        "requiresPlayerScript": false
+      },
+      {
+        "type": "response",
+        "client": "Android",
+        "identifier": "ANDROID",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 1,
+        "adaptiveFormats": 25
+      },
+      {
+        "type": "offered",
+        "client": "Android",
+        "format": {
+          "itag": "18",
+          "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+          "bitrate": "84376",
+          "averageBitrate": "84322",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": false,
+          "hasUrl": true,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Android",
+        "format": {
+          "itag": "139",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.5\"",
+          "bitrate": "50498",
+          "averageBitrate": "48871",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Android",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Android",
+        "format": {
+          "itag": "249",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "64337",
+          "averageBitrate": "51365",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Android",
+        "format": {
+          "itag": "251",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "149858",
+          "averageBitrate": "134520",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Android",
+        "format": {
+          "itag": "599",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.5\"",
+          "bitrate": "32458",
+          "averageBitrate": "30863",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Android",
+        "format": {
+          "itag": "600",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "45286",
+          "averageBitrate": "34878",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "Android",
+        "itag": 18,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "Android",
+        "itag": 139,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Android",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Android",
+        "itag": 249,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Android",
+        "itag": 251,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Android",
+        "itag": 599,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Android",
+        "itag": 600,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "best",
+        "client": "Android",
+        "itag": 18,
+        "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+        "bitrate": 84376,
+        "channels": 2,
+        "isDrc": false
+      }
+    ],
+    "Android-media.jsonl": [
+      {
+        "type": "capability",
+        "client": "Android",
+        "identifier": "ANDROID",
+        "playback": true,
+        "oauth": false,
+        "requiresPlayerScript": false
+      },
+      {
+        "type": "response",
+        "client": "Android",
+        "identifier": "ANDROID",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 1,
+        "adaptiveFormats": 25
+      },
+      {
+        "type": "offered",
+        "client": "Android",
+        "format": {
+          "itag": "18",
+          "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+          "bitrate": "84376",
+          "averageBitrate": "84322",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": false,
+          "hasUrl": true,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Android",
+        "format": {
+          "itag": "139",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.5\"",
+          "bitrate": "50498",
+          "averageBitrate": "48871",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Android",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Android",
+        "format": {
+          "itag": "249",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "64337",
+          "averageBitrate": "51365",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Android",
+        "format": {
+          "itag": "251",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "149858",
+          "averageBitrate": "134520",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Android",
+        "format": {
+          "itag": "599",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.5\"",
+          "bitrate": "32458",
+          "averageBitrate": "30863",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Android",
+        "format": {
+          "itag": "600",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "45286",
+          "averageBitrate": "34878",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "Android",
+        "itag": 18,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "Android",
+        "itag": 139,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Android",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Android",
+        "itag": 249,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Android",
+        "itag": 251,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Android",
+        "itag": 599,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Android",
+        "itag": 600,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "best",
+        "client": "Android",
+        "itag": 18,
+        "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+        "bitrate": 84376,
+        "channels": 2,
+        "isDrc": false
+      },
+      {
+        "type": "media",
+        "client": "Android",
+        "itag": 18,
+        "bytesRead": 4096
+      }
+    ],
+    "AndroidMusic-formats.jsonl": [
+      {
+        "type": "capability",
+        "client": "AndroidMusic",
+        "identifier": "ANDROID_MUSIC",
+        "playback": true,
+        "oauth": false,
+        "requiresPlayerScript": false
+      },
+      {
+        "type": "response",
+        "client": "AndroidMusic",
+        "identifier": "ANDROID_MUSIC",
+        "status": "LOGIN_REQUIRED",
+        "videoId": null,
+        "formats": 0,
+        "adaptiveFormats": 0
+      },
+      {
+        "type": "error",
+        "client": "AndroidMusic",
+        "stage": "formats",
+        "causes": [
+          "FriendlyException:"
+        ]
+      }
+    ],
+    "AndroidVr-formats.jsonl": [
+      {
+        "type": "capability",
+        "client": "AndroidVr",
+        "identifier": "ANDROID_VR",
+        "playback": true,
+        "oauth": false,
+        "requiresPlayerScript": false
+      },
+      {
+        "type": "response",
+        "client": "AndroidVr",
+        "identifier": "ANDROID_VR",
+        "status": "LOGIN_REQUIRED",
+        "videoId": null,
+        "formats": 0,
+        "adaptiveFormats": 0
+      },
+      {
+        "type": "error",
+        "client": "AndroidVr",
+        "stage": "formats",
+        "causes": [
+          "FriendlyException:"
+        ]
+      }
+    ],
+    "Ios-capture.jsonl": [
+      {
+        "type": "capability",
+        "client": "Ios",
+        "identifier": "IOS",
+        "playback": true,
+        "oauth": false,
+        "requiresPlayerScript": false
+      },
+      {
+        "type": "response",
+        "client": "Ios",
+        "identifier": "IOS",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 0,
+        "adaptiveFormats": 14
+      },
+      {
+        "type": "offered",
+        "client": "Ios",
+        "format": {
+          "itag": "139",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.5\"",
+          "bitrate": "50498",
+          "averageBitrate": "48871",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": true,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Ios",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": true,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "Ios",
+        "itag": 139,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "Ios",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "best",
+        "client": "Ios",
+        "itag": 140,
+        "mimeType": "audio/mp4; codecs=mp4a.40.2",
+        "bitrate": 131079,
+        "channels": 2,
+        "isDrc": false
+      },
+      {
+        "type": "media",
+        "client": "Ios",
+        "itag": 140,
+        "bytesRead": 4096
+      },
+      {
+        "type": "capture",
+        "client": "Ios",
+        "itag": 140,
+        "bytes": 3696606
+      }
+    ],
+    "Ios-formats.jsonl": [
+      {
+        "type": "capability",
+        "client": "Ios",
+        "identifier": "IOS",
+        "playback": true,
+        "oauth": false,
+        "requiresPlayerScript": false
+      },
+      {
+        "type": "response",
+        "client": "Ios",
+        "identifier": "IOS",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 0,
+        "adaptiveFormats": 14
+      },
+      {
+        "type": "offered",
+        "client": "Ios",
+        "format": {
+          "itag": "139",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.5\"",
+          "bitrate": "50498",
+          "averageBitrate": "48871",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": true,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Ios",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": true,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "Ios",
+        "itag": 139,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "Ios",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "best",
+        "client": "Ios",
+        "itag": 140,
+        "mimeType": "audio/mp4; codecs=mp4a.40.2",
+        "bitrate": 131079,
+        "channels": 2,
+        "isDrc": false
+      }
+    ],
+    "Ios-media.jsonl": [
+      {
+        "type": "capability",
+        "client": "Ios",
+        "identifier": "IOS",
+        "playback": true,
+        "oauth": false,
+        "requiresPlayerScript": false
+      },
+      {
+        "type": "response",
+        "client": "Ios",
+        "identifier": "IOS",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 0,
+        "adaptiveFormats": 14
+      },
+      {
+        "type": "offered",
+        "client": "Ios",
+        "format": {
+          "itag": "139",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.5\"",
+          "bitrate": "50498",
+          "averageBitrate": "48871",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": true,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Ios",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": true,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "Ios",
+        "itag": 139,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "Ios",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "best",
+        "client": "Ios",
+        "itag": 140,
+        "mimeType": "audio/mp4; codecs=mp4a.40.2",
+        "bitrate": 131079,
+        "channels": 2,
+        "isDrc": false
+      },
+      {
+        "type": "media",
+        "client": "Ios",
+        "itag": 140,
+        "bytesRead": 4096
+      }
+    ],
+    "Ios-play.jsonl": [
+      {
+        "type": "capability",
+        "client": "Ios",
+        "identifier": "IOS",
+        "playback": true,
+        "oauth": false,
+        "requiresPlayerScript": false
+      },
+      {
+        "type": "response",
+        "client": "Ios",
+        "identifier": "IOS",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 0,
+        "adaptiveFormats": 14
+      },
+      {
+        "type": "offered",
+        "client": "Ios",
+        "format": {
+          "itag": "139",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.5\"",
+          "bitrate": "50498",
+          "averageBitrate": "48871",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": true,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Ios",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": true,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "Ios",
+        "itag": 139,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "Ios",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "best",
+        "client": "Ios",
+        "itag": 140,
+        "mimeType": "audio/mp4; codecs=mp4a.40.2",
+        "bitrate": 131079,
+        "channels": 2,
+        "isDrc": false
+      },
+      {
+        "type": "response",
+        "client": "Ios",
+        "identifier": "IOS",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 0,
+        "adaptiveFormats": 14
+      },
+      {
+        "type": "offered",
+        "client": "Ios",
+        "format": {
+          "itag": "139",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.5\"",
+          "bitrate": "50498",
+          "averageBitrate": "48871",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": true,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Ios",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": true,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "Ios",
+        "itag": 139,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "Ios",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "aac-decoder",
+        "client": "Ios",
+        "sampleRate": 44100,
+        "channels": 2,
+        "frameSamples": 1024
+      },
+      {
+        "type": "playback",
+        "client": "Ios",
+        "frames": 500,
+        "bytes": 123905,
+        "volume": 100,
+        "filters": "none (explicitly set)",
+        "opusPacketsObserved": 0
+      }
+    ],
+    "Music-formats.jsonl": [
+      {
+        "type": "capability",
+        "client": "Music",
+        "identifier": "WEB_REMIX",
+        "playback": false,
+        "oauth": false,
+        "requiresPlayerScript": true
+      }
+    ],
+    "MWeb-formats.jsonl": [
+      {
+        "type": "capability",
+        "client": "MWeb",
+        "identifier": "MWEB",
+        "playback": true,
+        "oauth": false,
+        "requiresPlayerScript": true
+      },
+      {
+        "type": "response",
+        "client": "MWeb",
+        "identifier": "MWEB",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 1,
+        "adaptiveFormats": 25
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "18",
+          "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+          "bitrate": "84376",
+          "averageBitrate": "84322",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": false,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "249",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "64337",
+          "averageBitrate": "51365",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "250",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "82030",
+          "averageBitrate": "67958",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "251",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "149858",
+          "averageBitrate": "134520",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "599",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.5\"",
+          "bitrate": "32458",
+          "averageBitrate": "30863",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "600",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "45286",
+          "averageBitrate": "34878",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 18,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 249,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 250,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 251,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 599,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 600,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "best",
+        "client": "MWeb",
+        "itag": 251,
+        "mimeType": "audio/webm; codecs=opus",
+        "bitrate": 149858,
+        "channels": 2,
+        "isDrc": false
+      }
+    ],
+    "MWeb-media.jsonl": [
+      {
+        "type": "capability",
+        "client": "MWeb",
+        "identifier": "MWEB",
+        "playback": true,
+        "oauth": false,
+        "requiresPlayerScript": true
+      },
+      {
+        "type": "response",
+        "client": "MWeb",
+        "identifier": "MWEB",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 1,
+        "adaptiveFormats": 25
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "18",
+          "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+          "bitrate": "84376",
+          "averageBitrate": "84322",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": false,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "249",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "64337",
+          "averageBitrate": "51365",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "250",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "82030",
+          "averageBitrate": "67958",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "251",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "149858",
+          "averageBitrate": "134520",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "599",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.5\"",
+          "bitrate": "32458",
+          "averageBitrate": "30863",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "600",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "45286",
+          "averageBitrate": "34878",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 18,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 249,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 250,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 251,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 599,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 600,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "best",
+        "client": "MWeb",
+        "itag": 251,
+        "mimeType": "audio/webm; codecs=opus",
+        "bitrate": 149858,
+        "channels": 2,
+        "isDrc": false
+      },
+      {
+        "type": "cipher-resolved",
+        "client": "MWeb",
+        "itag": 18,
+        "nonempty": true
+      },
+      {
+        "type": "media",
+        "client": "MWeb",
+        "itag": 18,
+        "bytesRead": 4096
+      },
+      {
+        "type": "cipher-resolved",
+        "client": "MWeb",
+        "itag": 140,
+        "nonempty": true
+      },
+      {
+        "type": "media-target",
+        "client": "MWeb",
+        "itag": 140
+      },
+      {
+        "type": "error",
+        "client": "MWeb",
+        "stage": "media",
+        "causes": [
+          "RuntimeException:HTTP403"
+        ]
+      },
+      {
+        "type": "cipher-resolved",
+        "client": "MWeb",
+        "itag": 249,
+        "nonempty": true
+      },
+      {
+        "type": "media-target",
+        "client": "MWeb",
+        "itag": 249
+      },
+      {
+        "type": "error",
+        "client": "MWeb",
+        "stage": "media",
+        "causes": [
+          "RuntimeException:HTTP403"
+        ]
+      },
+      {
+        "type": "cipher-resolved",
+        "client": "MWeb",
+        "itag": 250,
+        "nonempty": true
+      },
+      {
+        "type": "media-target",
+        "client": "MWeb",
+        "itag": 250
+      },
+      {
+        "type": "error",
+        "client": "MWeb",
+        "stage": "media",
+        "causes": [
+          "RuntimeException:HTTP403"
+        ]
+      },
+      {
+        "type": "cipher-resolved",
+        "client": "MWeb",
+        "itag": 251,
+        "nonempty": true
+      },
+      {
+        "type": "media-target",
+        "client": "MWeb",
+        "itag": 251
+      },
+      {
+        "type": "error",
+        "client": "MWeb",
+        "stage": "media",
+        "causes": [
+          "RuntimeException:HTTP403"
+        ]
+      },
+      {
+        "type": "cipher-resolved",
+        "client": "MWeb",
+        "itag": 600,
+        "nonempty": true
+      },
+      {
+        "type": "media-target",
+        "client": "MWeb",
+        "itag": 600
+      },
+      {
+        "type": "error",
+        "client": "MWeb",
+        "stage": "media",
+        "causes": [
+          "RuntimeException:HTTP403"
+        ]
+      }
+    ],
+    "MWeb-play.jsonl": [
+      {
+        "type": "capability",
+        "client": "MWeb",
+        "identifier": "MWEB",
+        "playback": true,
+        "oauth": false,
+        "requiresPlayerScript": true
+      },
+      {
+        "type": "response",
+        "client": "MWeb",
+        "identifier": "MWEB",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 1,
+        "adaptiveFormats": 25
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "18",
+          "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+          "bitrate": "84376",
+          "averageBitrate": "84322",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": false,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "249",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "64337",
+          "averageBitrate": "51365",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "250",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "82030",
+          "averageBitrate": "67958",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "251",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "149858",
+          "averageBitrate": "134520",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "599",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.5\"",
+          "bitrate": "32458",
+          "averageBitrate": "30863",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "600",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "45286",
+          "averageBitrate": "34878",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 18,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 249,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 250,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 251,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 599,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 600,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "best",
+        "client": "MWeb",
+        "itag": 251,
+        "mimeType": "audio/webm; codecs=opus",
+        "bitrate": 149858,
+        "channels": 2,
+        "isDrc": false
+      },
+      {
+        "type": "response",
+        "client": "MWeb",
+        "identifier": "MWEB",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 1,
+        "adaptiveFormats": 25
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "18",
+          "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+          "bitrate": "84376",
+          "averageBitrate": "84322",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": false,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "249",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "64337",
+          "averageBitrate": "51365",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "250",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "82030",
+          "averageBitrate": "67958",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "251",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "149858",
+          "averageBitrate": "134520",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "599",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.5\"",
+          "bitrate": "32458",
+          "averageBitrate": "30863",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "MWeb",
+        "format": {
+          "itag": "600",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "45286",
+          "averageBitrate": "34878",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 18,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 249,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 250,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 251,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 599,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "MWeb",
+        "itag": 600,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "error",
+        "client": "MWeb",
+        "stage": "playback",
+        "causes": [
+          "AllClientsFailedException:HTTP403"
+        ]
+      },
+      {
+        "type": "playback",
+        "client": "MWeb",
+        "frames": 0,
+        "bytes": 0,
+        "volume": 100,
+        "filters": "none (explicitly set)",
+        "opusPacketsObserved": 0
+      }
+    ],
+    "Tv-formats.jsonl": [
+      {
+        "type": "capability",
+        "client": "Tv",
+        "identifier": "TVHTML5",
+        "playback": true,
+        "oauth": true,
+        "requiresPlayerScript": true
+      },
+      {
+        "type": "response",
+        "client": "Tv",
+        "identifier": "TVHTML5",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 1,
+        "adaptiveFormats": 22
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "18",
+          "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+          "bitrate": "84376",
+          "averageBitrate": "84322",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": false,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "249",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "64337",
+          "averageBitrate": "51365",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "250",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "82030",
+          "averageBitrate": "67958",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "251",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "149858",
+          "averageBitrate": "134520",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 18,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 249,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 250,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 251,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "best",
+        "client": "Tv",
+        "itag": 18,
+        "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+        "bitrate": 84376,
+        "channels": 2,
+        "isDrc": false
+      }
+    ],
+    "Tv-media.jsonl": [
+      {
+        "type": "capability",
+        "client": "Tv",
+        "identifier": "TVHTML5",
+        "playback": true,
+        "oauth": true,
+        "requiresPlayerScript": true
+      },
+      {
+        "type": "response",
+        "client": "Tv",
+        "identifier": "TVHTML5",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 1,
+        "adaptiveFormats": 22
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "18",
+          "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+          "bitrate": "84376",
+          "averageBitrate": "84322",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": false,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "249",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "64337",
+          "averageBitrate": "51365",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "250",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "82030",
+          "averageBitrate": "67958",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "251",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "149858",
+          "averageBitrate": "134520",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 18,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 249,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 250,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 251,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "best",
+        "client": "Tv",
+        "itag": 18,
+        "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+        "bitrate": 84376,
+        "channels": 2,
+        "isDrc": false
+      },
+      {
+        "type": "cipher-resolved",
+        "client": "Tv",
+        "itag": 18,
+        "nonempty": true
+      },
+      {
+        "type": "media",
+        "client": "Tv",
+        "itag": 18,
+        "bytesRead": 4096
+      }
+    ],
+    "Tv-play.jsonl": [
+      {
+        "type": "capability",
+        "client": "Tv",
+        "identifier": "TVHTML5",
+        "playback": true,
+        "oauth": true,
+        "requiresPlayerScript": true
+      },
+      {
+        "type": "response",
+        "client": "Tv",
+        "identifier": "TVHTML5",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 1,
+        "adaptiveFormats": 22
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "18",
+          "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+          "bitrate": "84376",
+          "averageBitrate": "84322",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": false,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "249",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "64337",
+          "averageBitrate": "51365",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "250",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "82030",
+          "averageBitrate": "67958",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "251",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "149858",
+          "averageBitrate": "134520",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 18,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 249,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 250,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 251,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "best",
+        "client": "Tv",
+        "itag": 18,
+        "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+        "bitrate": 84376,
+        "channels": 2,
+        "isDrc": false
+      },
+      {
+        "type": "response",
+        "client": "Tv",
+        "identifier": "TVHTML5",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 1,
+        "adaptiveFormats": 22
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "18",
+          "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+          "bitrate": "84376",
+          "averageBitrate": "84322",
+          "audioSampleRate": "22050",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": false,
+          "hasUrl": false,
+          "hasSignatureCipher": true,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "249",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "64337",
+          "averageBitrate": "51365",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "250",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "82030",
+          "averageBitrate": "67958",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Tv",
+        "format": {
+          "itag": "251",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "149858",
+          "averageBitrate": "134520",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 18,
+        "isDrc": false,
+        "accepted": true,
+        "reason": "accepted"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 249,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 250,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Tv",
+        "itag": 251,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "aac-decoder",
+        "client": "Tv",
+        "sampleRate": 44100,
+        "channels": 2,
+        "frameSamples": 2048
+      },
+      {
+        "type": "playback",
+        "client": "Tv",
+        "frames": 500,
+        "bytes": 123125,
+        "volume": 100,
+        "filters": "none (explicitly set)",
+        "opusPacketsObserved": 0
+      }
+    ],
+    "TvHtml5Simply-formats.jsonl": [
+      {
+        "type": "capability",
+        "client": "TvHtml5Simply",
+        "identifier": "TVHTML5_SIMPLY",
+        "playback": true,
+        "oauth": false,
+        "requiresPlayerScript": true
+      },
+      {
+        "type": "response",
+        "client": "TvHtml5Simply",
+        "identifier": "TVHTML5_SIMPLY",
+        "status": "UNPLAYABLE",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 0,
+        "adaptiveFormats": 0
+      },
+      {
+        "type": "error",
+        "client": "TvHtml5Simply",
+        "stage": "formats",
+        "causes": [
+          "FriendlyException:LOGIN_REQUIRED"
+        ]
+      }
+    ],
+    "Web-formats.jsonl": [
+      {
+        "type": "capability",
+        "client": "Web",
+        "identifier": "WEB",
+        "playback": true,
+        "oauth": false,
+        "requiresPlayerScript": true
+      },
+      {
+        "type": "response",
+        "client": "Web",
+        "identifier": "WEB",
+        "status": "OK",
+        "videoId": "ViOzYSYWCMM",
+        "formats": 0,
+        "adaptiveFormats": 22
+      },
+      {
+        "type": "offered",
+        "client": "Web",
+        "format": {
+          "itag": "140",
+          "mimeType": "audio/mp4; codecs=\"mp4a.40.2\"",
+          "bitrate": "131079",
+          "averageBitrate": "129583",
+          "audioSampleRate": "44100",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Web",
+        "format": {
+          "itag": "249",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "64337",
+          "averageBitrate": "51365",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Web",
+        "format": {
+          "itag": "250",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "82030",
+          "averageBitrate": "67958",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "offered",
+        "client": "Web",
+        "format": {
+          "itag": "251",
+          "mimeType": "audio/webm; codecs=\"opus\"",
+          "bitrate": "149858",
+          "averageBitrate": "134520",
+          "audioSampleRate": "48000",
+          "audioChannels": "2",
+          "isDrc": null,
+          "audioOnly": true,
+          "hasUrl": false,
+          "hasSignatureCipher": false,
+          "hasContentLength": true
+        }
+      },
+      {
+        "type": "extracted",
+        "client": "Web",
+        "itag": 140,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Web",
+        "itag": 249,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Web",
+        "itag": 250,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "extracted",
+        "client": "Web",
+        "itag": 251,
+        "isDrc": false,
+        "accepted": false,
+        "reason": "missing playable URL (including signatureCipher URL)"
+      },
+      {
+        "type": "error",
+        "client": "Web",
+        "stage": "formats",
+        "causes": [
+          "RuntimeException:NO_SUPPORTED_AUDIO"
+        ]
+      }
+    ],
+    "WebEmbedded-formats.jsonl": [
+      {
+        "type": "capability",
+        "client": "WebEmbedded",
+        "identifier": "WEB_EMBEDDED_PLAYER",
+        "playback": true,
+        "oauth": false,
+        "requiresPlayerScript": true
+      },
+      {
+        "type": "response",
+        "client": "WebEmbedded",
+        "identifier": "WEB_EMBEDDED_PLAYER",
+        "status": "ERROR",
+        "videoId": null,
+        "formats": 0,
+        "adaptiveFormats": 0
+      },
+      {
+        "type": "error",
+        "client": "WebEmbedded",
+        "stage": "formats",
+        "causes": [
+          "FriendlyException:"
+        ]
+      }
+    ]
+  },
+  "routes": [
+    {
+      "query": "ViOzYSYWCMM",
+      "http": 200,
+      "loadType": "track",
+      "tracks": [
+        {
+          "identifier": "ViOzYSYWCMM",
+          "title": "New Genesis (UTA from ONE PIECE FILM RED)",
+          "author": "Ado - Topic",
+          "length": 228000,
+          "source": "youtube",
+          "isrc": null
+        }
+      ]
+    },
+    {
+      "query": "https://www.youtube.com/watch?v=ViOzYSYWCMM",
+      "http": 200,
+      "loadType": "track",
+      "tracks": [
+        {
+          "identifier": "ViOzYSYWCMM",
+          "title": "New Genesis (UTA from ONE PIECE FILM RED)",
+          "author": "Ado - Topic",
+          "length": 228000,
+          "source": "youtube",
+          "isrc": null
+        }
+      ]
+    },
+    {
+      "query": "ytmsearch:Ado New Genesis",
+      "http": 200,
+      "loadType": "search",
+      "tracks": [
+        {
+          "identifier": "ViOzYSYWCMM",
+          "title": "新時代 (ウタ from ONE PIECE FILM RED) - New Genesis (UTA from ONE PIECE FILM RED)",
+          "author": "Ado",
+          "length": 229000,
+          "source": "youtube",
+          "isrc": null
+        },
+        {
+          "identifier": "vHfAjfKVMew",
+          "title": "逆光 (ウタ from ONE PIECE FILM RED) - Backlight (UTA from ONE PIECE FILM RED)",
+          "author": "Ado",
+          "length": 238000,
+          "source": "youtube",
+          "isrc": null
+        },
+        {
+          "identifier": "T8eJzgW9rUc",
+          "title": "新時代 (Live At 日本武道館, 2023) - New Genesis (Live At Nippon Budokan, 2023)",
+          "author": "Ado",
+          "length": 266000,
+          "source": "youtube",
+          "isrc": null
+        },
+        {
+          "identifier": "ivGSglSvINE",
+          "title": "新時代 (Live At さいたまスーパーアリーナ, 2025) - New Genesis (Live At Saitama Super Arena, 2025)",
+          "author": "Ado",
+          "length": 269000,
+          "source": "youtube",
+          "isrc": null
+        },
+        {
+          "identifier": "R3BWPEl767I",
+          "title": "新時代 (Live At Saitama Super Arena, 2022) - New Genesis (Live At Saitama Super Arena, 2022)",
+          "author": "Ado",
+          "length": 243000,
+          "source": "youtube",
+          "isrc": null
+        }
+      ]
+    },
+    {
+      "query": "spsearch:Ado New Genesis",
+      "http": 200,
+      "loadType": "error",
+      "tracks": []
+    }
+  ],
+  "spotify": [
+    {
+      "spotifyId": "7aEoox8i9HfxTUUdWhlXec",
+      "http": 200,
+      "loadType": "error",
+      "info": null,
+      "errorKeywords": [
+        "token",
+        "access",
+        "spotify",
+        "failed"
+      ]
+    },
+    {
+      "spotifyId": "6A8NfypDHuwiLWbo4a1yca",
+      "http": 200,
+      "loadType": "error",
+      "info": null,
+      "errorKeywords": [
+        "token",
+        "access",
+        "spotify",
+        "failed"
+      ]
+    }
+  ],
+  "iosMedia": {
+    "fileBytes": 3696606,
+    "sha256": "b48111059744d2739c7797f36dce12ba5c0ab3a74407b9e73c3b178b04e8d914",
+    "tracks": [
+      {
+        "container": "MP4 audio-only",
+        "sampleEntry": "mp4a",
+        "channels": 2,
+        "sampleRate": 44100,
+        "audioSpecificConfig": "12100000000000000000000000000000",
+        "audioObjectType": 2,
+        "sampleCount": 9830,
+        "audioBytes": 3652351,
+        "durationSeconds": 228.21444444444444,
+        "audioBitrate": 128032.24647383309,
+        "measurement": "sum of mdat payloads in single-audio-track fragmented MP4"
+      }
+    ]
+  }
+}
